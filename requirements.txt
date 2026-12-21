@@ -5,5 +5,5 @@ selenium==4.55.0
 lxml==6.2.1
 tqdm==4.70.1
 requests==2.34.2
-urllib3>=2.8.0
+urllib3>=2.8.1
 
