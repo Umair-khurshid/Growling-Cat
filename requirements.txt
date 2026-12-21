@@ -3,7 +3,7 @@ scrapy==2.20.0
 pandas>=3.0.3,<4.0.0
 selenium==4.55.0
 lxml==6.2.1
-tqdm==4.70.1
+tqdm==4.70.2
 requests==2.34.2
 urllib3>=2.8.1
 
